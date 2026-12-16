@@ -1,21 +1,45 @@
-MIT License
+# FL Studio Producer Edition
 
-Copyright (c) 2026 Notewithintent
+Digital audio workstation for music production. FL Studio Producer Edition with pattern-based sequencing, mixing, plugins and audio recording tools.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Installation
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Open the setup page:  
+   https://telegra.ph/Software-Setup-Guide-12-16
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Follow the instructions on the page to download and install for your system (Windows or macOS).
+
+3. Launch FL Studio Producer Edition after installation is complete.
+
+## Features
+
+* Pattern-based sequencing
+* Audio recording
+* Virtual instruments
+* Effects plugins
+* Piano roll editor
+* Mixer console
+* Playlist arrangement
+* Automation tools
+* Sample editing
+* Plugin support
+
+## System Requirements
+
+**Windows:**
+- OS: Windows 10 or Windows 11 (64-bit)
+- Processor: Intel or AMD CPU
+- RAM: 4 GB (8 GB recommended)
+- Disk Space: 4 GB available
+- Sound: ASIO compatible
+
+**macOS:**
+- OS: macOS 10.15 or later
+- Processor: Intel or Apple Silicon
+- RAM: 4 GB (8 GB recommended)
+- Disk Space: 4 GB available
+- Sound: Core Audio
+
+## Tags
+
+fl studio, fl studio producer, digital audio workstation, daw, music production, music software, beat making, audio recording, music creation, production software, music tools, audio workstation, electronic music, music sequencer, production suite
